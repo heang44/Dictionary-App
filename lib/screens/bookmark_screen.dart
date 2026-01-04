@@ -32,6 +32,27 @@ class _BookmarkScreenState extends State<BookmarkScreen> {
     final bookmarks = bookmarkManager.bookmarks;
 
     return Scaffold(
+      drawer: Drawer(
+          child: ListView(
+            children: const [
+              DrawerHeader(
+                child: Text('Drawer Header'),
+              ),
+              ListTile(
+                leading: Icon(Icons.home),
+                title: Text('Home'),
+              ),
+              ListTile(
+                leading: Icon(Icons.info),
+                title: Text('About'),
+              ),
+              ListTile(
+                leading: Icon(Icons.settings),
+                title: Text('Settings'),
+              ),
+            ],
+          ),
+        ),
       appBar: AppBar(
         title: const Text('Bookmarks'),
       ),
